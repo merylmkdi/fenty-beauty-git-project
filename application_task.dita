@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="application_task">
+    <title>How to Apply Gloss Bomb Universal Lip Luminizer</title>
+    <shortdesc>Follow these steps to apply Gloss Bomb Universal Lip Luminizer for a smooth,
+        high-shine finish.</shortdesc>
+    <prolog>
+        <author>Meryl Mikidadi</author>
+        <critdates>
+            <created date="2026-06-06"/>
+            <revised modified="2026-06-20"/>
+        </critdates>
+    </prolog>
+    <taskbody>
+        <context>
+            <p><ph keyref="product"/> can be applied alone or layered over lipstick to create a glossy, high-shine finish.</p>
+        </context>
+        <steps>
+            <step>
+                <cmd>Apply the gloss evenly across the upper and lower lips using the XXL
+                    applicator.</cmd>
+            </step>
+            <step>
+                <cmd>Press the lips together gently to distribute the product evenly.</cmd>
+            </step>
+            <step>
+                <cmd>Reapply as needed throughout the day to maintain shine and hydration.</cmd>
+            </step>
+        </steps>
+    </taskbody>
+</task>
