@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="product_concept">
+    <title>Gloss Bomb Universal Lip Luminizer</title>
+    <shortdesc>The Gloss Bomb Universal Lip Luminizer is a universal lip gloss developed by Fenty
+        Beauty. Its hydrating formula delivers intense shine while complementing a wide range of
+        skin tones.</shortdesc>
+    <prolog>
+        <author>Meryl Mikidadi</author>
+        <critdates>
+            <created date="2026-06-06"/>
+        </critdates>
+    </prolog>
+    <conbody>
+        <p>Gloss Bomb Universal Lip Luminizer</p>
+        
+        <fig>
+            <title>Gloss Bomb Universal Lip Luminizer</title>
+            <image keyref="glossbomb-main"/>
+        </fig>
+        
+        <p>The Gloss Bomb Universal Lip Luminizer is one of Fenty Beauty's flagship products.</p>
+        <p>Designed to provide shine and comfort, it combines a non-sticky texture with nourishing
+            ingredients such as shea butter and vitamin E.</p>
+        <p>The product is available in multiple shades and finishes to address different consumer
+            preferences and beauty needs.</p>
+        <p>Thanks to its inclusive positioning, Gloss Bomb is marketed to a broad audience and
+            serves as an ideal example for demonstrating content reuse principles in DITA.</p>
+    </conbody>
+</concept>
